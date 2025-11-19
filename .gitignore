@@ -1,0 +1,25 @@
+# Dependencias
+/vendor/
+composer.lock
+
+# Configuración local
+includes/config.php
+
+# Archivos temporales
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-*
+
+# Cache de dompdf
+/vendor/dompdf/dompdf/lib/fonts/*.ttf
+/vendor/dompdf/dompdf/lib/fonts/*.ufm
+
+# Archivos de usuario
+uploads/*
+!uploads/.gitkeep
